@@ -49,7 +49,7 @@
                 "open_issues": 93,
                 "owner": "ziadoz",
                 "repo": "awesome-php",
-                "stars": 32817,
+                "stars": 32816,
                 "topics": [
                   "awesome",
                   "awesome-lists",
@@ -78,7 +78,7 @@
                 "open_issues": 103,
                 "owner": "chiraggude",
                 "repo": "awesome-laravel",
-                "stars": 13140,
+                "stars": 13139,
                 "topics": [
                   "awesome",
                   "laravel",
@@ -128,10 +128,10 @@
                 "language": "Blade",
                 "license": null,
                 "last_commit": "2026-11-25T15:43:55Z",
-                "open_issues": 31,
+                "open_issues": 36,
                 "owner": "laravel",
                 "repo": "laravel",
-                "stars": 85439,
+                "stars": 85354,
                 "topics": [
                   "framework",
                   "laravel",
@@ -153,10 +153,10 @@
                 "language": "PHP",
                 "license": "MIT",
                 "last_commit": "2026-11-27T13:55:38Z",
-                "open_issues": 103,
+                "open_issues": 107,
                 "owner": "laravel",
                 "repo": "framework",
-                "stars": 35195,
+                "stars": 35220,
                 "topics": [
                   "framework",
                   "laravel",
@@ -202,7 +202,7 @@
                 "open_issues": 15,
                 "owner": "laravel",
                 "repo": "docs",
-                "stars": 3515,
+                "stars": 3514,
                 "topics": [
                   "docs",
                   "laravel"
@@ -226,7 +226,7 @@
                 "open_issues": 13,
                 "owner": "laravel",
                 "repo": "cashier-stripe",
-                "stars": 2550,
+                "stars": 2551,
                 "topics": [
                   "billing",
                   "laravel",
@@ -321,7 +321,7 @@
                 "language": "PHP",
                 "license": "MIT",
                 "last_commit": "2026-11-27T13:16:01Z",
-                "open_issues": 127,
+                "open_issues": 128,
                 "owner": "PHP-CS-Fixer",
                 "repo": "PHP-CS-Fixer",
                 "stars": 13584,
@@ -350,7 +350,7 @@
                 "open_issues": 14,
                 "owner": "php-fig",
                 "repo": "fig-standards",
-                "stars": 12514,
+                "stars": 12512,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:21:30.446Z"
@@ -709,7 +709,7 @@
                 "open_issues": 48,
                 "owner": "DopplerHQ",
                 "repo": "awesome-interview-questions",
-                "stars": 85791,
+                "stars": 85799,
                 "topics": [
                   "android-interview-questions",
                   "angularjs-interview-questions",
@@ -739,7 +739,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T18:26:18.465Z",
+    "last_updated": "2026-11-28T17:10:25.372Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of resources for learning about the Laravel PHP Framework",
